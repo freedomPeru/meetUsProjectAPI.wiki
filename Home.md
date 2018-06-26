@@ -12,4 +12,5 @@ The endpoint that will cover this funcionality will be `POST /places`.
 ### Search participants
 The main user could search for posibles participants by their full name and then add them to the solicitude for seeing places. The app will saved the user id in memory. The main user could look for many participants.
 
+#### API
 The endpoint that will cover this funcionality will be `GET /participants`
