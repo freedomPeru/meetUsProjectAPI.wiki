@@ -1,9 +1,7 @@
-# meetUsProject
-This repository intends to guide the API Rest endpoint that will be used for the project.
+# Meet us Project!
+The objective is to develop an app that could help meet people in a middle place where they are located at that moment.
 
 ## Functionalities
-En las siguientes líneas se describirán las funcionalidades de la app.
-
 
 ### See common places
 The main user could add other users he/she would like to meet and choose for a meeting purpose. Then, the app will show a list of 20 places where they can meet.
