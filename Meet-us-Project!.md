@@ -1,4 +1,3 @@
-# Meet us Project!
 The objective is to develop an app that could help meet people in a middle place where they are located at that moment.
 
 For API information clic here.
