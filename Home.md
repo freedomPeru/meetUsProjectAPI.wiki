@@ -1,6 +1,8 @@
 # Meet us Project!
 The objective is to develop an app that could help meet people in a middle place where they are located at that moment.
 
+![MSA](https://unfvpe-my.sharepoint.com/:i:/g/personal/2011011221_unfv_edu_pe/EWGoUDNLwxZMic4-jX2VxXMBwxghsGar3KAHjlbhA79rIA?e=QfR0ej)
+
 ## Functionalities
 
 ### See common places
