@@ -3,6 +3,8 @@ The objective is to develop an app that could help meet people in a middle place
 
 ![MSA](https://unfvpe-my.sharepoint.com/:i:/g/personal/2011011221_unfv_edu_pe/EWGoUDNLwxZMic4-jX2VxXMBwxghsGar3KAHjlbhA79rIA?e=QfR0ej)
 
+![s](https://unfvpe-my.sharepoint.com/:i:/g/personal/2011011221_unfv_edu_pe/EWGoUDNLwxZMic4-jX2VxXMBwxghsGar3KAHjlbhA79rIA)
+
 ## Functionalities
 
 ### See common places
