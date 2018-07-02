@@ -2,4 +2,4 @@ The objective is to develop an app that could help meet people in a middle place
 
 For API information [clic here](https://github.com/freedomPeru/meetUsProjectAPI/wiki/API-Catalogue).
 
-![ddddd](https://goo.gl/images/udJu7y)
+![GitHub Logo](/images/logo.png)
